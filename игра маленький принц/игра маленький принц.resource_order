@@ -1,0 +1,11 @@
+{
+  "FolderOrderSettings":[],
+  "ResourceOrderSettings":[
+    {"name":"obj_follower","order":5,"path":"objects/obj_follower/obj_follower.yy",},
+    {"name":"oPlayer","order":3,"path":"objects/oPlayer/oPlayer.yy",},
+    {"name":"oWall","order":4,"path":"objects/oWall/oWall.yy",},
+    {"name":"spr_follower","order":6,"path":"sprites/spr_follower/spr_follower.yy",},
+    {"name":"Spr_player","order":1,"path":"sprites/Spr_player/Spr_player.yy",},
+    {"name":"sWall","order":2,"path":"sprites/sWall/sWall.yy",},
+  ],
+}
